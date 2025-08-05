@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+body {
+    background-image: url(/multimedia/fondo.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+
+/* ---------------------HEADER------------------------- */
+.logo-header {
+    width: 15vh;
+    margin: 2vh;
+    justify-self: right;
+}
+
+header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding: 1vh 2vw;
+    border: solid black 1px;
+    background-color: rgba(255, 255, 255, 0.9); /* mejora visibilidad */
+}
+
+
+.navbar-container {
+    margin-left: 5vw;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+}
+
+.nav-item {
+    background-color: #3B5436; 
+    padding: 2vh;
+    margin: 2vh;
+    text-decoration: none;
+    color: black;
+    border: solid black 1px;
+    border-radius: 25px;
+}
+
+.search-container {
+    margin-right: 2vw;
+
+}
+
+.button-search {
+    width: 10vw;
+    height: 5vh;
+    border-radius: 25px;
+}
+
+.search {
+    height: 5vh;
+    width: 10vw;
+    border-radius: 25px;
+    border: solid black 1px;
+}
+
+/* ---------------------BANNER------------------------- */
+
+.hero-img {
+    width: 100%;
+    height: auto;
+}
+
+/* ---------------------MAIN------------------------- */
+
+.titulo-home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #833B20;
+    margin-top: 5vh;
+    font-size: 1.5em;
+}
+
+.imagenes-principales {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 5vh;
+    background-color: rgba(240, 240, 240, 0.8);
+    border: gray solid 1px ;
+    margin: 5vh;
+    padding: 2vh;
+    border-radius: 25px;
+}
+
+.imagenes-principales img {
+    width: 25%;
+    justify-content: space-between;
+    border-radius: 10%;
+}
+
+.subtitle-home{
+    display: flex;
+    justify-content: center;
+    padding: 5vh;
+    color: #833B20;
+}
+
+
+
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 5vh 10vw;
+}
+
+
+.card {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 1rem;
+    background-color: #fdfdfd;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    max-width: 600px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    align-items: start;
+}
+
+.img-card-home img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.text-card {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0.5rem;
+}
+
+.text-card h2 {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 0;
+}
+
+.text-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+}
+
+.price-buy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-buy label {
+    font-weight: bold;
+    color: #222;
+    font-size: 1rem;
+}
+
+.price-buy button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.price-buy button:hover {
+    background-color: #555;
+}
+
+
+
+
+
+/* ---------------------FOOTER------------------------- */
+
+footer {
+    border: solid black 1px;
+}
+.footer-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh 5vw;
+    flex-wrap: wrap;
+}
+
+.iconos-redes {
+    display: flex;
+}
+
+.iconos-redes a img {
+    width: 10vh;
+}
+
+.logo-footer {
+    width: 15vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
